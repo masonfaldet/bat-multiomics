@@ -1,0 +1,89 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# PostgreSQL / database artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+
+# Generated outputs
+out/
+outputs/
+results/
+logs/
+*.log
+
+# Raw or local data directories
+data/
+raw_data/
+external_data/
+intermediate/
+scratch/
+tmp/
+temp/
+
+# Large analysis exports
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# IDE/editor metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+
+# Local notebooks and ad hoc reports
+notebooks/.ipynb_checkpoints/
+reports/
+figures/
+
+# Keep source-controlled examples
+!config/
+!config/*.example.json
+!config/*.env.example
+!requirements.txt
+!README.md
+!analysis/README.md
+
+# Local pipeline configuration (machine-specific paths/credentials)
+config/pipeline.env
+*.zip

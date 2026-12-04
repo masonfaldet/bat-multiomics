@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Ruff lint (pyflakes + syntax errors)
+        run: ruff check .
+
+      - name: Byte-compile check
+        run: python -m compileall -q analysis scripts
+
+      - name: Shell syntax check
+        run: bash -n batdb_one_click_reset_load_analyze.sh

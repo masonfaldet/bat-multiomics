@@ -1,0 +1,9 @@
+[tool.ruff]
+target-version = "py39"
+line-length = 120
+
+[tool.ruff.lint]
+# Pyflakes (unused imports/vars, undefined names) + syntax errors only.
+# This is legacy scientific analysis code; broader style rules are not
+# enforced to avoid unrelated churn.
+select = ["E9", "F"]
